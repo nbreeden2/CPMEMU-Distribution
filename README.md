@@ -57,6 +57,11 @@ Linux PC. Known so far:
 
 Reports of what works and what doesn't on real Linux are very welcome.
 
+## Source code
+
+The full source, with build instructions for Windows and Linux, is at
+[github.com/nbreeden2/CPMEMU](https://github.com/nbreeden2/CPMEMU).
+
 ## Licence
 
 CPMEMU is free for non-commercial use. Each package has a `LICENSES`
