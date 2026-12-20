@@ -26,8 +26,8 @@ Get the newest version from the
 **Linux:** unpack, then start it from a terminal in that folder:
 
 ```
-tar xzf cpmemu-1.7-linux-x64.tar.gz
-cd cpmemu-1.7-linux-x64
+tar xzf cpmemu-1.8-linux-x64.tar.gz
+cd cpmemu-1.8-linux-x64
 ./start.sh
 ```
 
@@ -48,8 +48,8 @@ with `docs/GUIDE.md`, or `docs/index.html` in a browser).
 
 ## The Linux preview
 
-The Linux package is new in 1.7 and has not yet been tried on a real
-Linux PC. Known so far:
+The Linux package first came with 1.7 and has not yet been tried on a
+real Linux PC. Known so far:
 
 - Under WSL the display windows can't be resized, and the front panel's
   switch clicks come late. Both may be WSL only.
