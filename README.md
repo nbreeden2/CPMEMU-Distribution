@@ -26,8 +26,8 @@ Get the newest version from the
 **Linux:** unpack, then start it from a terminal in that folder:
 
 ```
-tar xzf cpmemu-1.8-linux-x64.tar.gz
-cd cpmemu-1.8-linux-x64
+tar xzf cpmemu-1.9-linux-x64.tar.gz
+cd cpmemu-1.9-linux-x64
 ./start.sh
 ```
 
@@ -40,7 +40,9 @@ Then, on both:
    On Windows, Ctrl-Break also works.
 
 `GameNight.bat` (Windows) or `./GameNight.sh` (Linux) starts the graphics
-showcase. `profile-editor` changes which cards the machine has, in your
+showcase. `Christmas.bat` or `./Christmas.sh` shows 52 vintage Christmas
+cards on the SDI, with carols on the sound card (Windows only for now).
+`profile-editor` changes which cards the machine has, in your
 web browser.
 
 Each package has a `README.txt` and the full manuals in `docs/` (start
