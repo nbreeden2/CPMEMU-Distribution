@@ -26,8 +26,8 @@ Get the newest version from the
 **Linux:** unpack, then start it from a terminal in that folder:
 
 ```
-tar xzf cpmemu-1.9-linux-x64.tar.gz
-cd cpmemu-1.9-linux-x64
+tar xzf cpmemu-2.00-linux-x64.tar.gz
+cd cpmemu-2.00-linux-x64
 ./start.sh
 ```
 
