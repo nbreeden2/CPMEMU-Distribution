@@ -3,7 +3,8 @@
 CPMEMU is an emulator for S-100 bus computers: the IMSAI 8080, the Altair
 8800 and the Cromemco Z-1. It runs CP/M (2.2 and 3), along with Cromemco
 CDOS and Cromix, and emulates many period cards: the Cromemco Dazzler and
-SDI graphics, the D+7A analog I/O board, the Am9511 maths chip, a Tektronix
+SDI graphics, the IMSAI VIO and Processor Technology VDM-1 text video
+with the Tarbell floppy and CUTS cassette, the D+7A analog I/O board, the Am9511 maths chip, a Tektronix
 4010 terminal, a sound card and a working front panel.
 
 This repository holds the ready-to-run packages. There is nothing to
@@ -26,8 +27,8 @@ Get the newest version from the
 **Linux:** unpack, then start it from a terminal in that folder:
 
 ```
-tar xzf cpmemu-2.01-linux-x64.tar.gz
-cd cpmemu-2.01-linux-x64
+tar xzf cpmemu-2.02-linux-x64.tar.gz
+cd cpmemu-2.02-linux-x64
 ./start.sh
 ```
 
